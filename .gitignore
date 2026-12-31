@@ -1,0 +1,21 @@
+# Mac files
+.DS_Store
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# VS Code settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Future JavaScript dependencies
+node_modules/
+
+# Environment files
+.env
+# .env.*
+# !.env.example
